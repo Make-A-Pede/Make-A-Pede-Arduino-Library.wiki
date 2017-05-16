@@ -9,7 +9,7 @@ Download all three files in this directory and place them in a folder named "Mak
 ### ```setupMaP()```
 Configures Bluetooth and outputs for Make-A-Pede. Should be called in ```setup()```.
 ### ```bluetoothControl()```
-Receives and processes messages from connected Bluetooth device. Calls userCode() repeatedly.
+Receives and processes messages from connected Bluetooth device. Should be called in ```loop()```. Calls ```userCode()``` repeatedly.
 ### ```setLeftSpeed(int speed)```
 Set the speed of the left side of the drive in the range of 0-255. 
 ### ```setRightSpeed(int speed)```
@@ -23,7 +23,7 @@ Setup the ultrasonic sensor with the given trigger and echo pins.
 ### ```usReadDistance()```
 Read distance from ultrasonic sensor in inches.
 ### ```usReadDistance(int unit)```
-Read distance from ultrasonic sensor in the specified units (CM or IN).
+Read distance from ultrasonic sensor in the specified units (```CM``` or ```IN```).
 ### ```enableObstacleAvoid(bool enable)```
 Enable/disable the obstacle avoid program using the ultrasonic sensor. If enabled, robot will stop driving forwards 10 inches before hitting objects.
 
