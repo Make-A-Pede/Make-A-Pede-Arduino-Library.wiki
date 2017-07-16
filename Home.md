@@ -38,10 +38,20 @@ Get the current value of the right antennae sensor (```LOW``` (not pressed) or `
 ### ```void enableObstacleAvoid(bool enable)```
 Enable/disable obstacle avoidance using the antennae sensors.
 ### ```void getHeading()```
-Read the value of Arduino 101's integrated gyro into the "heading" variable. **Only available on the 101 and if USE_IMU is defined in MakeAPede.h.**
+Read the value of Arduino 101's integrated gyroscope into the "heading" variable. **Only available on the 101 and if USE_IMU is defined in MakeAPede.h.**
 ### ```void setupDisplay()```
 Configure eye displays. **Only available if USE_DISPLAYS is defined in MakeAPede.h.**
 ### ```void showEyes()```
 Display eyes on the displays. **Only available if USE_DISPLAYS is defined in MakeAPede.h.**
 
-
+## Variables
+### ```int leftSpeed```
+The speed of the left motors in the range 0-255. This can read/modified inside userCode.
+### ```int rightSpeed```
+The speed of the right motors in the range 0-255. This can read/modified inside userCode.
+### ```int leftDir```
+The direction of the left motors (``LOW`` is forward and ``HIGH`` is backward). This can read/modified inside userCode.
+### ```int rightDir```
+The direction of the right motors (``LOW`` is forward and ``HIGH`` is backward). This can read/modified inside userCode.
+### ```float heading```
+The heading of robot as read from the Arduino 101's integrated gyroscope. Updated when getHeading is called. **Only available on the 101 and if USE_IMU is defined in MakeAPede.h.**
